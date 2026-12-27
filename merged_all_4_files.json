@@ -19918,6 +19918,15 @@
     "correct_answer": "आगे बाधा है"
   },
   {
-     
+    "id": 31,
+    "question": "किस चिह्न पर \"आगे स्कूल है\" लिखा है?",
+    "options": [
+      "पैदल यात्री क्रॉसिंग (Pedestrian crossing)",
+      "मवेशी / जानवर (Cattle)",
+      "गिरते पत्थर (Falling rocks)",
+      "स्कूल आगे है (School ahead)"
+    ],
+    "correct_option": 4,
+    "correct_answer": "स्कूल आगे है (School ahead)"
   }
 ]
